@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Pavan Kumar Pediredla — Resume</title>
+<style>
+  @page { size: A4; margin: 12mm 13mm; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    color: #1a1a1a;
+    font-size: 9.4pt;
+    line-height: 1.45;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  a { color: #1a1a1a; text-decoration: none; }
+  h1, h2, h3, h4, p, ul { margin: 0; }
+  ul { padding-left: 13px; }
+
+  .top { border-bottom: 2px solid #ff481f; padding-bottom: 8px; }
+  h1 {
+    font-size: 22pt;
+    letter-spacing: 0.5px;
+    line-height: 1.05;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+  .title {
+    margin-top: 3px;
+    font-size: 9.6pt;
+    letter-spacing: 2.2px;
+    text-transform: uppercase;
+    color: #ff481f;
+    font-weight: 600;
+  }
+  .contact {
+    margin-top: 6px;
+    font-size: 8.8pt;
+    color: #444;
+  }
+  .contact span + span::before { content: "  ·  "; color: #bbb; }
+
+  h2 {
+    margin: 11px 0 5px;
+    font-size: 9pt;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #b82020;
+    border-bottom: 1px solid #e2e2e2;
+    padding-bottom: 3px;
+  }
+  .summary { color: #333; }
+
+  .role { margin-bottom: 8px; }
+  .role-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .role-head h3 { font-size: 10.2pt; font-weight: 700; }
+  .role-head .period { font-size: 8.6pt; color: #666; white-space: nowrap; }
+  .company { font-size: 9pt; color: #ff481f; font-weight: 600; margin-bottom: 2px; }
+  .role ul { margin-top: 2px; }
+  .role li { margin-bottom: 1.6px; color: #2b2b2b; }
+
+  .projects { display: flex; flex-direction: column; gap: 4px; }
+  .project-line { color: #2b2b2b; }
+  .project-line strong { font-weight: 700; }
+
+  .cols { display: flex; gap: 16px; }
+  .cols > div { flex: 1; }
+  .skills p { margin-bottom: 2px; color: #2b2b2b; }
+  .skills b { color: #111; }
+
+  .edu-line { display: flex; justify-content: space-between; gap: 12px; }
+  .edu-line .meta { color: #666; }
+  .cert { color: #2b2b2b; }
+</style>
+</head>
+<body>
+
+  <header class="top">
+    <h1>Pavan Kumar Pediredla</h1>
+    <p class="title">Java Full Stack Developer</p>
+    <p class="contact">
+      <span>pavanpk059@gmail.com</span>
+      <span>+91 95538 94152</span>
+      <span>Visakhapatnam, India</span>
+    </p>
+  </header>
+
+  <h2>Professional Summary</h2>
+  <p class="summary">
+    Java Full Stack Developer with 4 years of experience building enterprise applications across
+    backend and frontend. Delivered Spring Boot microservices, REST APIs and Oracle-backed loan and
+    fleet platforms, and improved loan processing speed by 45% while automating 30% of manual
+    operational tasks. Comfortable owning production issues from root-cause analysis to the fix.
+  </p>
+
+  <h2>Experience</h2>
+
+  <div class="role">
+    <div class="role-head">
+      <h3>Software Developer</h3>
+      <span class="period">Dec 2025 — Present</span>
+    </div>
+    <p class="company">Aaslin Technologies Private Limited</p>
+    <ul>
+      <li>Developed Spring Boot microservices and REST APIs that improved loan processing speed by 45%, secured with OAuth 2.0.</li>
+      <li>Built reusable Angular components with comprehensive form validation for an RMC and fleet management platform covering order, delivery, fleet, invoice and operational workflows.</li>
+      <li>Designed dynamic report generation and price adjustment for pricing accuracy and consistency.</li>
+      <li>Implemented Kafka event-driven notifications; containerised services with Docker and Kubernetes for scalability.</li>
+      <li>Optimised SQL queries and backend workflows; performed root-cause analysis on production incidents in Agile sprints.</li>
+    </ul>
+  </div>
+
+  <div class="role">
+    <div class="role-head">
+      <h3>Java Developer</h3>
+      <span class="period">Dec 2022 — Nov 2025</span>
+    </div>
+    <p class="company">Virinchi Limited</p>
+    <ul>
+      <li>Built responsive loan management UI with reusable, validated Angular modules; delivered Spring Boot and REST services improving loan processing speed by 45%.</li>
+      <li>Designed Oracle schemas and optimised complex SQL for high-throughput loan transaction processing.</li>
+      <li>Integrated the Stripe API for recurring payments and connected services to ReactJS / TypeScript front ends.</li>
+      <li>Automated SMS and email notifications through third-party integrations, removing 30% of manual operational tasks.</li>
+      <li>Implemented error handling and logging with SLF4J and Log4j2, improving monitoring and time to resolution.</li>
+    </ul>
+  </div>
+
+  <h2>Selected Projects</h2>
+  <div class="projects">
+    <p class="project-line"><strong>Fleet Management System</strong> — Air Bridgeman / Air ECC / AIR-RMC. Order processing with automated assignment, vehicle and driver management, dynamic reports and Kafka notifications. Java, Spring Boot, Hibernate, Oracle, Angular, Kubernetes.</p>
+    <p class="project-line"><strong>Moneytree</strong> — Loan Management System. Instalment and underwriting workflows, electronic signature integration, OAuth 2.0 security and tuned Oracle schemas. Java, Spring Boot, Hibernate, Angular, Stripe API.</p>
+    <p class="project-line"><strong>Restro Management System</strong> — Restaurant platform built as microfrontends in Angular, Vue.js and React over a Spring Boot backend and shared REST contracts.</p>
+  </div>
+
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <p><b>Backend:</b> Java 8/11/17/21, Spring Boot, Spring MVC, Spring Security, Spring WebFlux, Hibernate/JPA, Microservices, REST APIs, Swagger/OpenAPI, SOAP</p>
+    <p><b>Frontend:</b> Angular, ReactJS, Vue.js, AngularJS, TypeScript, JavaScript (ES6+), HTML5, CSS3, Bootstrap</p>
+    <p><b>Data &amp; Messaging:</b> Oracle, PostgreSQL, MySQL, MongoDB, Redis, Apache Kafka, OAuth 2.0</p>
+    <p><b>DevOps &amp; Cloud:</b> Docker, Kubernetes, Jenkins, Harness, GitHub Actions, Maven, Gradle, AWS (EC2, S3, Lambda), GCP, Azure Document Intelligence</p>
+    <p><b>Testing &amp; Tools:</b> JUnit, Mockito, Postman, SonarQube, Git, GitHub, Bitbucket, Jira, Agile Scrum</p>
+  </div>
+
+  <h2>Education &amp; Certification</h2>
+  <div class="cols">
+    <div>
+      <p class="edu-line"><span><b>M.C.A</b> — Vignan University, Guntur</span><span class="meta">CGPA 8.11</span></p>
+      <p class="edu-line"><span><b>B.Sc.</b> — Dr Lankapalli Bullayya College, Visakhapatnam</span><span class="meta">CGPA 7.11</span></p>
+    </div>
+    <div>
+      <p class="cert"><b>Spring Boot &amp; Microservices</b> — Udemy, 2022</p>
+    </div>
+  </div>
+
+</body>
+</html>

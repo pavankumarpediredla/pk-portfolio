@@ -1,0 +1,13 @@
+# Freebuff Desktop project metadata
+.freebuff/
+.cloud-attachments/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local logs
+*.log
