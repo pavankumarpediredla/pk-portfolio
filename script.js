@@ -307,15 +307,6 @@
         });
       });
 
-      document.querySelectorAll(".film-text h3, .head-title").forEach(function (title) {
-        gsap.from(title, {
-          y: 26,
-          opacity: 0,
-          duration: 1,
-          ease: "power3.out",
-          scrollTrigger: { trigger: title, start: "top 88%", once: true }
-        });
-      });
 
     } catch (error) {
       /* Motion is decoration here — never let it block the page. */

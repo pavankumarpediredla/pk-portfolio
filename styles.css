@@ -795,6 +795,32 @@ svg { display: block; }
 }
 .stack-card:hover p { color: var(--muted); }
 
+/* Official brand mark, used as a tinted watermark behind the label */
+.sc-icon {
+  position: absolute;
+  right: -8px;
+  bottom: -10px;
+  width: 102px;
+  height: 102px;
+  background: var(--orange);
+  -webkit-mask-image: var(--icon);
+  mask-image: var(--icon);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  opacity: 0.08;
+  z-index: 0;
+  pointer-events: none;
+  transition: opacity 0.5s var(--ease), transform 0.6s var(--ease);
+}
+.stack-card:hover .sc-icon { opacity: 0.22; transform: translate(-4px, -4px) scale(1.05); }
+.stack-card > h3,
+.stack-card > p,
+.sc-idx { position: relative; z-index: 1; }
+
 .stack-foot {
   display: flex;
   flex-wrap: wrap;
@@ -1429,6 +1455,7 @@ svg { display: block; }
   .mock-kpis { grid-template-columns: 1fr 1fr; }
   .mock-kpis div:last-child { display: none; }
   .stack-card { min-height: 128px; }
+  .sc-icon { width: 92px; height: 92px; right: -10px; bottom: -12px; }
   .film-num { font-size: 1.5rem; }
   .hero-meta { gap: 16px 22px; }
   .hero-meta div:nth-child(3) { display: none; }
