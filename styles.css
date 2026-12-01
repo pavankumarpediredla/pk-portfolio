@@ -675,10 +675,10 @@ svg { display: block; }
   aspect-ratio: 3 / 4;
   object-fit: cover;
   object-position: center 20%;
-  filter: grayscale(1) contrast(1.12) brightness(0.84);
+  filter: grayscale(0.35) contrast(1.08) brightness(0.9) saturate(1.05);
   transition: filter 1s var(--ease), transform 1.2s var(--ease);
 }
-.portrait:hover .portrait-frame img { filter: grayscale(0.15) contrast(1.05) brightness(0.98); transform: scale(1.03); }
+.portrait:hover .portrait-frame img { filter: grayscale(0) contrast(1.04) brightness(1) saturate(1.05); transform: scale(1.03); }
 .portrait-frame::after {
   content: "";
   position: absolute;
