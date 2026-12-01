@@ -317,16 +317,6 @@
         });
       });
 
-      document.querySelectorAll(".stat strong").forEach(function (num) {
-        gsap.from(num, {
-          scale: 0.86,
-          opacity: 0,
-          transformOrigin: "left bottom",
-          duration: 0.9,
-          ease: "power3.out",
-          scrollTrigger: { trigger: num, start: "top 92%", once: true }
-        });
-      });
     } catch (error) {
       /* Motion is decoration here — never let it block the page. */
       console.warn("Scroll animations unavailable:", error);
